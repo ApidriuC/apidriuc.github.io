@@ -27,7 +27,7 @@ const navLinks: NavLink[] = [
     { icon: 'rocket', labelKey: 'option-services-label', target: 'services-me', position: 'start' },
     { icon: 'code', labelKey: 'option-skills-label', target: 'skills-me', position: 'start' },
     { icon: 'folder', labelKey: 'option-projects-label', target: 'projects-me', position: 'start' },
-    { icon: 'mail', labelKey: 'option-contact-label', target: 'contact-me' }
+    { icon: 'mail', labelKey: 'option-contact-label', target: 'contact-me', position: 'start' }
 ];
 
 const sectionIds = navLinks.map(link => link.target);

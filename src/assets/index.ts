@@ -3,8 +3,6 @@ export { default as angularImage } from '../assets/angular-logo.svg';
 export { default as nestJsImage } from '../assets/nestjs-logo.svg';
 export { default as postgreSqlImage } from '../assets/postgresql-logo.svg';
 export { default as terraformImage } from '../assets/terraform-logo.svg';
-
-// Webp images
 export { default as awsImage } from '../assets/aws-logo.webp';
 export { default as azureImage } from '../assets/azure.webp';
 export { default as bingoImage } from '../assets/bingoResultado.webp';
@@ -33,9 +31,7 @@ export { default as pythonImage } from '../assets/python-logo.webp';
 export { default as reactImage } from '../assets/react-logo.webp';
 export { default as sqlImage } from '../assets/sql-logo.webp';
 export { default as streamLabsImage } from '../assets/stream-labs.webp';
-export { default as SupActaGrado } from '../assets/support_acta_grado.webp';
 export { default as SupCongresoIng } from '../assets/support_congreso_ing.webp';
-export { default as SupMintic } from '../assets/support_mintic_uis.webp';
 export { default as SupVeracode } from '../assets/support_veracode.webp';
 export { default as SyCaptcha } from '../assets/SyCaptcha.React.Challenge.Time.webp';
 export { default as visualImage } from '../assets/visual-logo.webp';

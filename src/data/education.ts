@@ -1,13 +1,6 @@
 import * as assets from '../assets';
 import { EducationItem } from 'types/props';
 
-/**
- * Para añadir un estudio/certificación: agrega un objeto a este array.
- *  - kind:   'degree' | 'postgrade' | 'certification' | 'event'
- *  - status: 'done' | 'in-progress'   ('in-progress' muestra el badge "En curso")
- *  - support: imagen del soporte/certificado (opcional)
- *  - title/place/details: claves i18n (en es.json / en.json)
- */
 export const educationItems: EducationItem[] = [
     {
         year: '2026',
@@ -31,8 +24,7 @@ export const educationItems: EducationItem[] = [
         status: 'done',
         titleKey: 'edu-eng-title',
         placeKey: 'edu-eng-place',
-        detailsKey: 'edu-eng-details',
-        support: assets.SupActaGrado
+        detailsKey: 'edu-eng-details'
     },
     {
         year: '2023',
@@ -40,8 +32,7 @@ export const educationItems: EducationItem[] = [
         status: 'done',
         titleKey: 'edu-mintic-title',
         placeKey: 'edu-mintic-place',
-        detailsKey: 'edu-mintic-details',
-        support: assets.SupMintic
+        detailsKey: 'edu-mintic-details'
     },
     {
         year: '2023',

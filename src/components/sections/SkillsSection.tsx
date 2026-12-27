@@ -35,14 +35,12 @@ export const SkillsSection = () => {
     return (
         <SectionFrame id="skills-me" className="w-full px-4 md:px-8 py-14">
             <div className="max-w-6xl mx-auto flex flex-col gap-6">
-                {/* Educación — protagonista, full width, tarjetas */}
                 <WindowFrame accent="green" title="EXPLORER — ~/education">
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                         {educationItems.map((item, index) => <EducationCard key={index} {...item} />)}
                     </div>
                 </WindowFrame>
 
-                {/* Skills — stack.json */}
                 <WindowFrame accent="blue" tab="stack.json">
                     <div className="code-view overflow-x-auto">
                         <Row>
@@ -111,11 +109,12 @@ const EducationCard = ({ year, kind, status, titleKey, placeKey, detailsKey, sup
                         <h6 className="italic md:text-lg xs:text-sm text-muted">{t(placeKey)}</h6>
                     </div>
                     <p className="text-justify md:text-base xs:text-xs xs:p-2 text-muted">{t(detailsKey)}</p>
-                    {support ? (
+                    {support && (
                         <div className="flex justify-center items-center pt-4">
                             <img alt={t(titleKey)} src={support} className="image_experience md:h-[45vh] xs:h-auto" loading="lazy" decoding="async" />
                         </div>
-                    ) : (
+                    )}
+                    {!support && status === 'in-progress' && (
                         <p className="text-center italic text-muted pt-4">{t('edu-no-support')}</p>
                     )}
                 </Form>
