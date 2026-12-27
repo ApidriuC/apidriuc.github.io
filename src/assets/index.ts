@@ -35,6 +35,8 @@ export { default as sqlImage } from '../assets/sql-logo.webp';
 export { default as streamLabsImage } from '../assets/stream-labs.webp';
 export { default as SupCongresoIng } from '../assets/support_congreso_ing.webp';
 export { default as SupVeracode } from '../assets/support_veracode.webp';
+export { default as SupDiplomaUpb } from '../assets/support_diploma_upb.webp';
+export { default as SupMisionTic } from '../assets/support_mision_tic.webp';
 export { default as SyCaptcha } from '../assets/SyCaptcha.React.Challenge.Time.webp';
 export { default as visualImage } from '../assets/visual-logo.webp';
 export { default as vsCodeImage } from '../assets/vsco-logo.webp';

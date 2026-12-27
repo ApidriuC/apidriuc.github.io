@@ -24,7 +24,8 @@ export const educationItems: EducationItem[] = [
         status: 'done',
         titleKey: 'edu-eng-title',
         placeKey: 'edu-eng-place',
-        detailsKey: 'edu-eng-details'
+        detailsKey: 'edu-eng-details',
+        support: assets.SupDiplomaUpb
     },
     {
         year: '2023',
@@ -41,7 +42,8 @@ export const educationItems: EducationItem[] = [
         status: 'done',
         titleKey: 'edu-mintic-title',
         placeKey: 'edu-mintic-place',
-        detailsKey: 'edu-mintic-details'
+        detailsKey: 'edu-mintic-details',
+        support: assets.SupMisionTic
     },
     {
         year: '2021',
