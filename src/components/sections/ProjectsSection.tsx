@@ -20,7 +20,10 @@ const langColor: Record<string, string> = {
     NestJS: '#e0234e',
     PostgreSQL: '#336791',
     AWS: '#ff9900',
-    Terraform: '#7b42bc'
+    Terraform: '#7b42bc',
+    'OWASP LLM Top 10': '#e5534b',
+    'MITRE ATLAS': '#d4761e',
+    WebHID: '#4285f4'
 };
 
 const slugify = (value: string) =>
@@ -38,7 +41,6 @@ export const ProjectsSection = () => {
         <SectionFrame id="projects-me" className="w-full px-4 md:px-8 py-14">
             <div className="max-w-6xl mx-auto">
                 <WindowFrame accent="orange" title="EXPLORER — ~/projects">
-                    {/* Nota: públicos vs. contribuciones privadas */}
                     <div className="flex items-start gap-3 p-3 mb-5 rounded-lg" style={{ background: 'var(--bg-2)', border: '1px solid var(--border)' }}>
                         <span className="accent mt-0.5 flex-shrink-0"><Icon name="lock" size={18} /></span>
                         <p className="text-muted text-left mono" style={{ fontSize: '0.78rem', lineHeight: 1.6 }}>

@@ -101,6 +101,8 @@
     "project-confidential": "Confidential project",
     "projects-view-more": "View more on GitHub",
     "bingo-project-label": "Bingo Generation Algorithm",
+    "project-llm-lab-desc": "Lab that measures how vulnerable an AI agent is. Across 1,650 runs, restricting its permissions and data egress cut successful attacks from 40.8% to 17.1%, with no loss of usefulness.",
+    "project-control-studio-desc": "Windows app to customize the PS5 DualSense controller: lighting, adaptive triggers, vibration and battery, with no Steam or extra software.",
     "project-payment-checkout-desc": "Credit-card checkout: React SPA and NestJS API with hexagonal architecture, stock reservation and AWS deployment.",
     "project-edesk-desc": "Customer-service centralization platform for taxpayers in Colombia: tax payments and procedures.",
     "project-streamlabs-desc": "Distributed system to manage, sync and share files, photos and video, with gallery and streaming.",

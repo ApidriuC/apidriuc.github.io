@@ -1,13 +1,20 @@
 import { Project } from 'types/props';
 import * as assets from '../assets';
 
-/**
- * Para añadir un proyecto: agrega un objeto nuevo a este array.
- *  - visibility: 'public'  -> código/repositorio abierto (se muestra "Ver" / "Código")
- *  - visibility: 'private' -> proyecto empresarial/confidencial (se muestra como contribución)
- *  - descKey: clave i18n opcional para una descripción corta (en es.json / en.json)
- */
 export const projects: Project[] = [
+    {
+        title: 'LLM Agent Lab',
+        descKey: 'project-llm-lab-desc',
+        link: 'https://github.com/ApidriuC/evaluacion-vulnerabilidades-agentes-llm',
+        image: assets.llmAgentLabImage,
+        visibility: 'public',
+        tags: [
+            { image: assets.pythonImage, alt: 'Python' },
+            { alt: 'OWASP LLM Top 10' },
+            { alt: 'MITRE ATLAS' },
+            { alt: 'Ollama' }
+        ]
+    },
     {
         title: 'Payment Checkout',
         descKey: 'project-payment-checkout-desc',
@@ -23,6 +30,21 @@ export const projects: Project[] = [
             { image: assets.awsImage, alt: 'AWS' },
             { image: assets.terraformImage, alt: 'Terraform' },
             { image: assets.nodeJsImage, alt: 'Node.js' }
+        ]
+    },
+    {
+        title: 'Control Studio',
+        descKey: 'project-control-studio-desc',
+        link: 'https://github.com/ApidriuC/control-studio',
+        image: assets.controlStudioImage,
+        visibility: 'public',
+        tags: [
+            { image: assets.javascriptImage, alt: 'JavaScript' },
+            { alt: 'WebHID' },
+            { image: assets.cSharpImage, alt: 'C#' },
+            { image: assets.netFrameworkImage, alt: '.NET Framework' },
+            { image: assets.htmlImage, alt: 'HTML' },
+            { image: assets.styleSheetImage, alt: 'CSS' }
         ]
     },
     {

@@ -77,7 +77,9 @@ Actualmente estoy fortaleciendo mi perfil hacia el **desarrollo seguro**, cursan
 
 | Proyecto | Descripción | Enlace |
 |---|---|---|
+| **LLM Agent Lab** | Laboratorio que mide qué tan vulnerable es un agente de IA. En 1.650 corridas, limitar sus permisos y su salida de datos bajó los ataques exitosos de 40,8 % a 17,1 %, sin perder utilidad. | [Repo](https://github.com/ApidriuC/evaluacion-vulnerabilidades-agentes-llm) |
 | **Payment Checkout** | Checkout de pago con tarjeta: SPA en React y API en NestJS con arquitectura hexagonal, reserva de stock y despliegue en AWS. | [Repo](https://github.com/ApidriuC/payment-checkout) |
+| **Control Studio** | App de Windows para personalizar el control DualSense de PS5: luces, gatillos adaptativos, vibración y batería, sin Steam ni programas extra. | [Repo](https://github.com/ApidriuC/control-studio) |
 | **EDESK Prisma** | Plataforma de centralización del servicio al cliente para contribuyentes en Colombia: impuestos y trámites. | [Demo](https://edeskprisma.syc.com.co/NoClient.html) |
 | **Stream For Labs** | Sistema distribuido para administrar, sincronizar y compartir archivos, fotos y video, con galería y streaming. | [Repo](https://github.com/IngDeiver/streams-for-labs-web-client) |
 | **SyCaptcha** | Captcha propio para detectar interacciones automatizadas o maliciosas. | [Repo](https://github.com/ApidriuC/SyCaptcha.Client) |
