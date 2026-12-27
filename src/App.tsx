@@ -14,6 +14,7 @@ import {
     BackToTop,
     NotificationProvider
 } from './components';
+import { openLinkedSection } from './utils/goToSection';
 
 export const App = () => {
     const { t, i18n } = useTranslation();
@@ -23,36 +24,22 @@ export const App = () => {
         document.documentElement.lang = i18n.language;
     }, [t, i18n.language]);
 
+    useEffect(openLinkedSection, []);
+
     return (
         <>
             <BgAnimation />
             <NotificationProvider>
                 <main className="w-full h-full overflow-auto">
-                    {/* Portada — terminal */}
                     <NavOptions />
                     <HelloSection />
-
-                    {/* Métricas — build output */}
                     <StatsSection />
-
-                    {/* Sobre mí — README.md */}
-                    <AboutMeSection />
-
-                    {/* Trayectoria — git log */}
                     <ExperienceSection />
-
-                    {/* Servicios — function() */}
-                    <ServicesSection />
-
-                    {/* Estudios y habilidades — stack.json */}
-                    <SkillsSection />
-
-                    {/* Proyectos — repos */}
                     <ProjectsSection />
-
-                    {/* Contacto — terminal */}
+                    <AboutMeSection />
+                    <ServicesSection />
+                    <SkillsSection />
                     <ConnectMeSection />
-
                     <BackToTop />
                 </main>
             </NotificationProvider>

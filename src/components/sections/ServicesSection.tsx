@@ -1,7 +1,7 @@
 import { CSSProperties } from 'react';
 import { useTranslation } from 'react-i18next';
 import { services } from '../../data';
-import { Icon, SectionFrame, WindowFrame } from '../common';
+import { Icon, SectionFrame, SectionHeading, WindowFrame } from '../common';
 
 const fnNames: Record<string, string> = {
     'svc-web-title': 'buildWebApps',
@@ -20,6 +20,7 @@ export const ServicesSection = () => {
     return (
         <SectionFrame id="services-me" className="w-full px-4 md:px-8 py-14">
             <div className="max-w-5xl mx-auto">
+                <SectionHeading>{t('option-services-label')}</SectionHeading>
                 <WindowFrame accent="cyan" tab="services.ts">
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
                         {services.map((service, index) => {

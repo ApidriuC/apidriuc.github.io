@@ -4,30 +4,25 @@ import { Language } from 'types/general';
 import { IconName } from 'types/props';
 import { useTheme } from '../../hooks/useTheme';
 import { useActiveSection } from '../../hooks/useActiveSection';
+import { goToSection } from '../../utils/goToSection';
 import { useNotification } from './NotificationComponent';
 import { Icon } from './Icon';
 import './NavOptions.css';
-
-const goToScroll = (id: string, position: ScrollLogicalPosition = 'center') => {
-    const section = document.getElementById(id);
-    if (section) section.scrollIntoView({ block: position, behavior: 'smooth' });
-};
 
 interface NavLink {
     icon: IconName;
     labelKey: string;
     target: string;
-    position?: ScrollLogicalPosition;
 }
 
 const navLinks: NavLink[] = [
-    { icon: 'home', labelKey: 'option-home-label', target: 'intro', position: 'start' },
-    { icon: 'user', labelKey: 'option-about-me-label', target: 'about-me', position: 'start' },
-    { icon: 'git-branch', labelKey: 'option-experience-label', target: 'experience-me', position: 'start' },
-    { icon: 'rocket', labelKey: 'option-services-label', target: 'services-me', position: 'start' },
-    { icon: 'code', labelKey: 'option-skills-label', target: 'skills-me', position: 'start' },
-    { icon: 'folder', labelKey: 'option-projects-label', target: 'projects-me', position: 'start' },
-    { icon: 'mail', labelKey: 'option-contact-label', target: 'contact-me', position: 'start' }
+    { icon: 'home', labelKey: 'option-home-label', target: 'intro' },
+    { icon: 'git-branch', labelKey: 'option-experience-label', target: 'experience-me' },
+    { icon: 'folder', labelKey: 'option-projects-label', target: 'projects-me' },
+    { icon: 'user', labelKey: 'option-about-me-label', target: 'about-me' },
+    { icon: 'rocket', labelKey: 'option-services-label', target: 'services-me' },
+    { icon: 'code', labelKey: 'option-skills-label', target: 'skills-me' },
+    { icon: 'mail', labelKey: 'option-contact-label', target: 'contact-me' }
 ];
 
 const sectionIds = navLinks.map(link => link.target);
@@ -50,8 +45,8 @@ export const NavOptions = () => {
         showNotification(t('notification-theme-change'));
     };
 
-    const handleNav = (target: string, position?: ScrollLogicalPosition) => {
-        goToScroll(target, position);
+    const handleNav = (target: string) => {
+        goToSection(target);
         setMenuOpen(false);
     };
 
@@ -71,7 +66,7 @@ export const NavOptions = () => {
                             className={`sb-item${activeSection === link.target ? ' active' : ''}`}
                             title={t(link.labelKey)}
                             aria-current={activeSection === link.target ? 'true' : undefined}
-                            onClick={() => handleNav(link.target, link.position)}
+                            onClick={() => handleNav(link.target)}
                         >
                             <Icon name={link.icon} size={15} />
                             <span className="sb-label">{t(link.labelKey)}</span>
@@ -111,7 +106,7 @@ export const NavOptions = () => {
                                 type="button"
                                 className={`sb-item${activeSection === link.target ? ' active' : ''}`}
                                 aria-current={activeSection === link.target ? 'true' : undefined}
-                                onClick={() => handleNav(link.target, link.position)}
+                                onClick={() => handleNav(link.target)}
                             >
                                 <Icon name={link.icon} size={17} />
                                 <span className="sb-label">{t(link.labelKey)}</span>

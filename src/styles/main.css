@@ -189,13 +189,16 @@ body *::-webkit-scrollbar-thumb:hover {
     letter-spacing: 0.02em;
 }
 
-/* Título de sección: "// 02 · nombre" */
 .section-heading {
+    display: flex;
+    gap: 0.5em;
     font-family: var(--font-mono);
     font-size: clamp(1.6rem, 4vw, 2.4rem);
     font-weight: 700;
+    line-height: 1.2;
     color: var(--text);
-    margin-bottom: 0.25rem;
+    margin-bottom: 1.25rem;
+    text-align: left;
 }
 
 .section-heading .hash {
@@ -506,7 +509,7 @@ body *::-webkit-scrollbar-thumb:hover {
    ABOUT — README.md renderizado
    ============================================================ */
 
-.md h1 {
+.md h3 {
     font-size: clamp(1.5rem, 4vw, 2.2rem);
     font-weight: 800;
     padding-bottom: 0.4rem;
@@ -514,7 +517,7 @@ body *::-webkit-scrollbar-thumb:hover {
     margin-bottom: 1rem;
 }
 
-.md h2 {
+.md h4 {
     font-family: var(--font-mono);
     font-size: 1.1rem;
     color: var(--purple);
@@ -1113,5 +1116,13 @@ body *::-webkit-scrollbar-thumb:hover {
 
     .code-row {
         grid-template-columns: 1.8rem 1fr;
+    }
+}
+
+@media (max-width: 1039px), (pointer: coarse) {
+    .repo-link,
+    .social-link,
+    .form_container .form_footer button {
+        min-height: 44px;
     }
 }

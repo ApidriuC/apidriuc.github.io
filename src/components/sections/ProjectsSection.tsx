@@ -2,7 +2,7 @@ import React from 'react';
 import { useTranslation } from 'react-i18next';
 import { Project } from 'types/props';
 import { projects, GITHUB_URL } from '../../data';
-import { Icon, SectionFrame, WindowFrame } from '../common';
+import { Icon, SectionFrame, SectionHeading, WindowFrame } from '../common';
 
 const langColor: Record<string, string> = {
     'C#': '#178600',
@@ -40,6 +40,7 @@ export const ProjectsSection = () => {
     return (
         <SectionFrame id="projects-me" className="w-full px-4 md:px-8 py-14">
             <div className="max-w-6xl mx-auto">
+                <SectionHeading>{t('option-projects-label')}</SectionHeading>
                 <WindowFrame accent="orange" title="EXPLORER — ~/projects">
                     <div className="flex items-start gap-3 p-3 mb-5 rounded-lg" style={{ background: 'var(--bg-2)', border: '1px solid var(--border)' }}>
                         <span className="accent mt-0.5 flex-shrink-0"><Icon name="lock" size={18} /></span>

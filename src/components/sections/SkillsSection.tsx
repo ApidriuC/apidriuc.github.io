@@ -2,7 +2,7 @@ import React, { CSSProperties, ReactNode, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { ContainerSkillProps, EducationItem, EducationKind, IconName, SkillBoxProps } from 'types/props';
 import { containersSkills, educationItems } from '../../data';
-import { Form, Icon, SectionFrame, WindowFrame } from '../common';
+import { Form, Icon, SectionFrame, SectionHeading, WindowFrame } from '../common';
 
 const kindIcon: Record<EducationKind, IconName> = {
     degree: 'graduation',
@@ -32,14 +32,19 @@ const Row = ({ children }: { children?: ReactNode }) => (
 );
 
 export const SkillsSection = () => {
+    const { t } = useTranslation();
+
     return (
         <SectionFrame id="skills-me" className="w-full px-4 md:px-8 py-14">
             <div className="max-w-6xl mx-auto flex flex-col gap-6">
-                <WindowFrame accent="green" title="EXPLORER — ~/education">
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                        {educationItems.map((item, index) => <EducationCard key={index} {...item} />)}
-                    </div>
-                </WindowFrame>
+                <div>
+                    <SectionHeading>{t('skills-heading')}</SectionHeading>
+                    <WindowFrame accent="green" title="EXPLORER — ~/education">
+                        <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            {educationItems.map((item, index) => <EducationCard key={index} {...item} />)}
+                        </div>
+                    </WindowFrame>
+                </div>
 
                 <WindowFrame accent="blue" tab="stack.json">
                     <div className="code-view overflow-x-auto">

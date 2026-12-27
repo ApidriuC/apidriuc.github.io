@@ -23,11 +23,11 @@ El portafolio está diseñado como un **editor de código / terminal**: cada sec
 |---|---|
 | 🏠 Inicio | Una **terminal** con animación de escritura (`./whoami --full`) |
 | 📊 Métricas | Salida de `npm run build` con contadores |
-| 👤 Sobre mí | Un archivo **`README.md`** renderizado |
 | 🌿 Trayectoria | Un **`git log`** con mi experiencia como commits |
+| 📁 Proyectos | Tarjetas tipo **repositorio de GitHub** |
+| 👤 Sobre mí | Un archivo **`README.md`** renderizado |
 | 🧠 Servicios | Tarjetas tipo **`function()`** |
 | 📦 Stack | Un **`stack.json`** con *syntax highlighting* |
-| 📁 Proyectos | Tarjetas tipo **repositorio de GitHub** |
 | 📬 Contacto | Una **terminal** con comandos |
 
 Además: **bilingüe Español/Inglés**, **modo claro y oscuro** (ambos persistentes) y diseño responsive.
@@ -57,8 +57,8 @@ Actualmente estoy fortaleciendo mi perfil hacia el **desarrollo seguro**, cursan
 - 🛡️ **Especialización en Seguridad Informática** — Universidad Pontificia Bolivariana · *en curso*
 - ☁️ **AWS Certified Cloud Practitioner** — Amazon Web Services · *en curso*
 - 🎓 **Ingeniero de Sistemas e Informática** — Universidad Pontificia Bolivariana · 2023
-- 🏅 **Certificación Misión TIC 2022** — Universidad Industrial de Santander · 2023
 - 🏅 **Certificación VERACODE** (seguridad de aplicaciones) · 2023
+- 🏅 **Certificación Misión TIC 2022** — Universidad Industrial de Santander · 2022
 - ✨ **1er Congreso Internacional de Ingeniería** — UPB · 2021
 
 ---
@@ -81,7 +81,7 @@ Actualmente estoy fortaleciendo mi perfil hacia el **desarrollo seguro**, cursan
 | **Payment Checkout** | Checkout de pago con tarjeta: SPA en React y API en NestJS con arquitectura hexagonal, reserva de stock y despliegue en AWS. | [Repo](https://github.com/ApidriuC/payment-checkout) |
 | **Control Studio** | App de Windows para personalizar el control DualSense de PS5: luces, gatillos adaptativos, vibración y batería, sin Steam ni programas extra. | [Repo](https://github.com/ApidriuC/control-studio) |
 | **EDESK Prisma** | Plataforma de centralización del servicio al cliente para contribuyentes en Colombia: impuestos y trámites. | [Demo](https://edeskprisma.syc.com.co/NoClient.html) |
-| **Stream For Labs** | Sistema distribuido para administrar, sincronizar y compartir archivos, fotos y video, con galería y streaming. | [Repo](https://github.com/IngDeiver/streams-for-labs-web-client) |
+| **Stream For Labs** | Proyecto en equipo: sistema distribuido para administrar, sincronizar y compartir archivos, fotos y video, con galería y streaming. | [Repo](https://github.com/IngDeiver/streams-for-labs-web-client) |
 | **SyCaptcha** | Captcha propio para detectar interacciones automatizadas o maliciosas. | [Repo](https://github.com/ApidriuC/SyCaptcha.Client) |
 | **MercAnalyzer** | Web scraping para análisis y comparación de precios del mercado. | [Repo](https://github.com/ApidriuC/MercAnalyzer.Client) |
 | **Dispensador – Casa Libro Total** | Módulo de registro y dispensación de recursos. | — |

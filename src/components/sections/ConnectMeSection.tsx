@@ -1,8 +1,5 @@
-import React from 'react';
 import { useTranslation } from 'react-i18next';
-import { IconName, SocialLink } from 'types/props';
-import { socials } from '../../data';
-import { Icon, RequestCvButton, SectionFrame, WindowFrame } from '../common';
+import { RequestCvButton, SectionFrame, SocialLinks, WindowFrame } from '../common';
 
 const Prompt = () => (
     <span className="term-prompt">
@@ -14,10 +11,6 @@ const Prompt = () => (
         <span className="sign">$</span>
     </span>
 );
-
-const socialLabel: Record<IconName, string> = {
-    github: 'github', linkedin: 'linkedin', mail: 'email'
-} as Record<IconName, string>;
 
 export const ConnectMeSection = () => {
     const { t } = useTranslation();
@@ -40,9 +33,7 @@ export const ConnectMeSection = () => {
                     <div className="mt-2"><RequestCvButton variant="primary" /></div>
 
                     <div className="term-line mt-6"><Prompt /><span className="term-cmd"> ls ./social</span></div>
-                    <ul className="flex flex-wrap gap-3 mt-2 list-none p-0">
-                        {socials.map(link => <SocialItem key={link.id} {...link} />)}
-                    </ul>
+                    <SocialLinks className="mt-2" />
 
                     <div className="term-line mt-6"><Prompt /><span className="term-cmd"> echo $COPYRIGHT</span></div>
                     <p className="term-out text-left mt-1">© {new Date().getFullYear()} {t('copyright-text')}</p>
@@ -53,12 +44,3 @@ export const ConnectMeSection = () => {
         </SectionFrame>
     );
 };
-
-const SocialItem = React.memo(({ alt, href, icon }: SocialLink) => (
-    <li>
-        <a className="social-link" title={alt} href={href} aria-label={alt} target="_blank" rel="noopener noreferrer">
-            <Icon name={icon} size={18} />
-            {socialLabel[icon] ?? ''}
-        </a>
-    </li>
-));

@@ -1,8 +1,7 @@
 import { useTranslation } from 'react-i18next';
 import { experienceItems } from '../../data';
-import { SectionFrame, WindowFrame } from '../common';
+import { SectionFrame, SectionHeading, WindowFrame } from '../common';
 
-/** Hash corto determinista (estilo git) a partir de un string. */
 const shortHash = (s: string) => {
     let h = 0;
     for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0;
@@ -15,6 +14,7 @@ export const ExperienceSection = () => {
     return (
         <SectionFrame id="experience-me" className="w-full px-4 md:px-8 py-14">
             <div className="max-w-3xl mx-auto">
+                <SectionHeading>{t('option-experience-label')}</SectionHeading>
                 <WindowFrame accent="purple" title={<>git log <span className="accent-file">--graph --oneline</span></>}>
                     <div className="gitlog">
                         {experienceItems.map((item, index) => (

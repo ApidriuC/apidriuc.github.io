@@ -66,6 +66,7 @@
     "svc-micro-title": "Microservices",
     "svc-micro-desc": "Webservices, automata and desktop applications with modular, scalable architectures for distributed systems.",
 
+    "skills-heading": "Education & skills",
     "edu-in-progress": "In progress",
     "edu-no-support": "The certificate will be available upon completion of the program.",
 
@@ -93,7 +94,7 @@
     "edu-congress-place": "Universidad Pontificia Bolivariana — Colombia",
     "edu-congress-details": "The 1st International Engineering Congress: Trends for Sustainable Development was a notable event where best practices and emerging trends in systems and computer engineering were discussed. Participating allowed me to gain a broad perspective on innovations and sustainable approaches in technological development, connecting with professionals and experts in the field.",
 
-    "projects-private-note": "The projects shown here are public. Many others are private or confidential (client or company work) and cannot be displayed; in those cases my work is reflected as a contribution to internal solutions.",
+    "projects-private-note": "Projects marked as public have their code on GitHub. The private ones, and many others I can't show here, are client or company work; in those cases my work is reflected as a contribution to internal solutions.",
     "project-public": "Public",
     "project-private": "Private",
     "project-view-code": "View code",
@@ -105,7 +106,7 @@
     "project-control-studio-desc": "Windows app to customize the PS5 DualSense controller: lighting, adaptive triggers, vibration and battery, with no Steam or extra software.",
     "project-payment-checkout-desc": "Credit-card checkout: React SPA and NestJS API with hexagonal architecture, stock reservation and AWS deployment.",
     "project-edesk-desc": "Customer-service centralization platform for taxpayers in Colombia: tax payments and procedures.",
-    "project-streamlabs-desc": "Distributed system to manage, sync and share files, photos and video, with gallery and streaming.",
+    "project-streamlabs-desc": "Team project: distributed system to manage, sync and share files, photos and video, with gallery and streaming.",
     "project-sycaptcha-desc": "Custom captcha to detect automated or malicious interactions.",
     "project-dispensador-desc": "Registration and dispensing module for Casa del Libro Total.",
     "project-mercanalyzer-desc": "Web scraping for market price analysis and comparison.",

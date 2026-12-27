@@ -30,18 +30,18 @@ export const educationItems: EducationItem[] = [
         year: '2023',
         kind: 'certification',
         status: 'done',
-        titleKey: 'edu-mintic-title',
-        placeKey: 'edu-mintic-place',
-        detailsKey: 'edu-mintic-details'
-    },
-    {
-        year: '2023',
-        kind: 'certification',
-        status: 'done',
         titleKey: 'edu-veracode-title',
         placeKey: 'edu-veracode-place',
         detailsKey: 'edu-veracode-details',
         support: assets.SupVeracode
+    },
+    {
+        year: '2022',
+        kind: 'certification',
+        status: 'done',
+        titleKey: 'edu-mintic-title',
+        placeKey: 'edu-mintic-place',
+        detailsKey: 'edu-mintic-details'
     },
     {
         year: '2021',

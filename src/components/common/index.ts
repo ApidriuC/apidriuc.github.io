@@ -3,6 +3,8 @@ export { Icon } from './Icon';
 export { NavOptions } from './NavOptions';
 export { BgAnimation } from './BgAnimation';
 export { SectionFrame } from './SectionFrame';
+export { SectionHeading } from './SectionHeading';
+export { SocialLinks } from './SocialLinks';
 export { WindowFrame } from './WindowFrame';
 export { Typewriter } from './Typewriter';
 export { RequestCvButton } from './RequestCvButton';

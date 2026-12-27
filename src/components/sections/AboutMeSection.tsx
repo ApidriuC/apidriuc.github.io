@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next';
-import { Icon, SectionFrame, WindowFrame } from '../common';
+import { Icon, SectionFrame, SectionHeading, WindowFrame } from '../common';
 import { IconName } from 'types/props';
 
 const facts: { icon: IconName; keyLabel: string; valueKey: string }[] = [
@@ -15,9 +15,10 @@ export const AboutMeSection = () => {
     return (
         <SectionFrame id="about-me" className="w-full px-4 md:px-8 py-14">
             <div className="max-w-4xl mx-auto">
+                <SectionHeading>{t('option-about-me-label')}</SectionHeading>
                 <WindowFrame accent="blue" tab="README.md">
                     <div className="md">
-                        <h1><span className="text-muted mono">#</span> Andrés Felipe Londoño Campos</h1>
+                        <h3><span className="text-muted mono">#</span> Andrés Felipe Londoño Campos</h3>
                         <blockquote><p>{t('intro-tagline')}</p></blockquote>
 
                         <p>{t('about-me-desc-1')}</p>
@@ -25,7 +26,7 @@ export const AboutMeSection = () => {
                         <p>{t('about-me-desc-3')}</p>
                         <p>{t('about-me-desc-4')}</p>
 
-                        <h2>## {t('about-facts-heading')}</h2>
+                        <h4>## {t('about-facts-heading')}</h4>
                         <ul className="md-list">
                             {facts.map(fact => (
                                 <li key={fact.keyLabel} className="flex items-center gap-2">

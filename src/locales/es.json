@@ -66,6 +66,7 @@
     "svc-micro-title": "Microservicios",
     "svc-micro-desc": "Webservices, autómatas y aplicaciones de escritorio con arquitecturas modulares y escalables para sistemas distribuidos.",
 
+    "skills-heading": "Estudios y habilidades",
     "edu-in-progress": "En curso",
     "edu-no-support": "El certificado estará disponible al finalizar el programa.",
 
@@ -93,7 +94,7 @@
     "edu-congress-place": "Universidad Pontificia Bolivariana — Colombia",
     "edu-congress-details": "El 1er Congreso Internacional de Ingeniería: Tendencias para el Desarrollo Sostenible fue un evento destacado donde se discutieron las mejores prácticas y tendencias emergentes en ingeniería de sistemas e informática. Participar me permitió adquirir una visión amplia sobre las innovaciones y los enfoques sostenibles en el desarrollo tecnológico, conectándome con profesionales y expertos del área.",
 
-    "projects-private-note": "Los proyectos aquí mostrados son públicos. Muchos otros son privados o confidenciales (de clientes o de la empresa) y no es posible exhibirlos; en esos casos mi aporte queda reflejado como contribución a soluciones internas.",
+    "projects-private-note": "Los proyectos marcados como públicos tienen su código en GitHub. Los privados, y muchos otros que no puedo mostrar aquí, son de clientes o de la empresa; en esos casos mi aporte queda reflejado como contribución a soluciones internas.",
     "project-public": "Público",
     "project-private": "Privado",
     "project-view-code": "Ver código",
@@ -105,7 +106,7 @@
     "project-control-studio-desc": "App de Windows para personalizar el control DualSense de PS5: luces, gatillos adaptativos, vibración y batería, sin Steam ni programas extra.",
     "project-payment-checkout-desc": "Checkout de pago con tarjeta: SPA en React y API en NestJS con arquitectura hexagonal, reserva de stock y despliegue en AWS.",
     "project-edesk-desc": "Plataforma de centralización del servicio al cliente para contribuyentes en Colombia: impuestos y trámites.",
-    "project-streamlabs-desc": "Sistema distribuido para administrar, sincronizar y compartir archivos, fotos y video, con galería y streaming.",
+    "project-streamlabs-desc": "Proyecto en equipo: sistema distribuido para administrar, sincronizar y compartir archivos, fotos y video, con galería y streaming.",
     "project-sycaptcha-desc": "Captcha propio para detectar interacciones automatizadas o maliciosas.",
     "project-dispensador-desc": "Módulo de registro y dispensación para Casa del Libro Total.",
     "project-mercanalyzer-desc": "WebScraping para análisis y comparación de precios del mercado.",
