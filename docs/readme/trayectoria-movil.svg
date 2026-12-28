@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 484" role="img" aria-labelledby="titulo">
+<title id="titulo">Trayectoria de Andrés Londoño en dos ramas de git: trabajo y estudios</title>
+<!-- textLength = caracteres × font-size × 0.6: hay que ajustarlo al cambiar un texto. -->
+<style>
+  text { font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace; fill:#1f2328; white-space:pre; }
+  .gris { fill:#59636e; } .morado { fill:#8250df; } .fecha { fill:#9a6700; } .encurso { fill:#bc4c00; }
+  .ventana { fill:#ffffff; stroke:#d0d7de; vector-effect:non-scaling-stroke; } .barra { fill:#eef1f5; }
+  .l0, .l1 { fill:none; stroke-width:2.2; stroke:#1a7f37; } .l1 { stroke:#0969da; } .curso { stroke-dasharray:3.52 4.18; }
+  .p0 { fill:#1a7f37; stroke:#1a7f37; } .p1 { fill:#0969da; stroke:#0969da; } .hueco { fill:#ffffff; stroke-width:2.2; }
+  .r0, .r1 { fill:none; stroke:#1a7f37; } .r1 { stroke:#0969da; } .t0 { fill:#1a7f37; } .t1 { fill:#0969da; }
+  @media (prefers-color-scheme: dark) {
+    text { font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace; fill:#e6edf3; white-space:pre; }
+    .gris { fill:#8b949e; } .morado { fill:#d2a8ff; } .fecha { fill:#e3b341; } .encurso { fill:#ffa657; }
+    .ventana { fill:#0d1117; stroke:#30363d; vector-effect:non-scaling-stroke; } .barra { fill:#161b22; }
+    .l0, .l1 { fill:none; stroke-width:2.2; stroke:#7ee787; } .l1 { stroke:#79c0ff; } .curso { stroke-dasharray:3.52 4.18; }
+    .p0 { fill:#7ee787; stroke:#7ee787; } .p1 { fill:#79c0ff; stroke:#79c0ff; } .hueco { fill:#0d1117; stroke-width:2.2; }
+    .r0, .r1 { fill:none; stroke:#7ee787; } .r1 { stroke:#79c0ff; } .t0 { fill:#7ee787; } .t1 { fill:#79c0ff; }
+  }
+</style>
+<rect class="ventana" x=".5" y=".5" width="359" height="483" rx="10"/>
+<path class="barra" d="M.5 30V10.5a10 10 0 0 1 10-10H349.5a10 10 0 0 1 10 10V30z"/>
+<circle cx="18" cy="15" r="4.5" fill="#ff5f56"/><circle cx="33" cy="15" r="4.5" fill="#ffbd2e"/><circle cx="48" cy="15" r="4.5" fill="#27c93f"/>
+<text x="66" y="19.32" font-size="12" textLength="57.6" lengthAdjust="spacingAndGlyphs" class="gris">git log </text><text x="123.6" y="19.32" font-size="12" textLength="93.6" lengthAdjust="spacingAndGlyphs" class="morado">--graph --all</text>
+<path class="l1" d="M42 206V446"/>
+<path class="l1 curso" d="M42 110V206"/>
+<path class="l0" d="M22 62V350C22 378.8 42 369.2 42 398"/>
+<circle class="p0 hueco" cx="22" cy="62" r="7.75"/><circle class="p0" cx="22" cy="62" r="3.5"/>
+<circle class="p1 hueco" cx="42" cy="110" r="5"/>
+<circle class="p1 hueco" cx="42" cy="158" r="5"/>
+<circle class="p1" cx="42" cy="206" r="5"/>
+<circle class="p1" cx="42" cy="254" r="5"/>
+<circle class="p0" cx="22" cy="302" r="5"/>
+<circle class="p0" cx="22" cy="350" r="5"/>
+<circle class="p1" cx="42" cy="398" r="5"/>
+<circle class="p1" cx="42" cy="446" r="5"/>
+<text x="60" y="63" font-size="13.2" textLength="190.1" lengthAdjust="spacingAndGlyphs" font-weight="600">Desarrollador Full Stack</text>
+<text x="60" y="80" font-size="12" textLength="72" lengthAdjust="spacingAndGlyphs" class="fecha">2025 – hoy</text>
+<text x="132" y="80" font-size="12" textLength="122.4" lengthAdjust="spacingAndGlyphs" class="gris"> · I.A.S Software</text>
+<rect class="r0" x="263.4" y="67.5" width="60.2" height="17" rx="8.5"/><text x="270.4" y="79.6" font-size="11" textLength="46.2" lengthAdjust="spacingAndGlyphs" class="t0">trabajo</text>
+<text x="60" y="111" font-size="13.2" textLength="229.7" lengthAdjust="spacingAndGlyphs" font-weight="600">Esp. en Seguridad Informática</text>
+<text x="60" y="128" font-size="12" textLength="57.6" lengthAdjust="spacingAndGlyphs" class="encurso">en curso</text>
+<text x="117.6" y="128" font-size="12" textLength="43.2" lengthAdjust="spacingAndGlyphs" class="gris"> · UPB</text>
+<rect class="r1" x="169.8" y="115.5" width="66.8" height="17" rx="8.5"/><text x="176.8" y="127.6" font-size="11" textLength="52.8" lengthAdjust="spacingAndGlyphs" class="t1">estudios</text>
+<text x="60" y="159" font-size="13.2" textLength="253.4" lengthAdjust="spacingAndGlyphs" font-weight="600">AWS Certified Cloud Practitioner</text>
+<text x="60" y="176" font-size="12" textLength="57.6" lengthAdjust="spacingAndGlyphs" class="encurso">en curso</text>
+<text x="60" y="207" font-size="13.2" textLength="277.2" lengthAdjust="spacingAndGlyphs" font-weight="600">Ingeniero de Sistemas e Informática</text>
+<text x="60" y="224" font-size="12" textLength="28.8" lengthAdjust="spacingAndGlyphs" class="fecha">2023</text>
+<text x="88.8" y="224" font-size="12" textLength="43.2" lengthAdjust="spacingAndGlyphs" class="gris"> · UPB</text>
+<text x="60" y="255" font-size="13.2" textLength="277.2" lengthAdjust="spacingAndGlyphs" font-weight="600">Veracode, seguridad de aplicaciones</text>
+<text x="60" y="272" font-size="12" textLength="28.8" lengthAdjust="spacingAndGlyphs" class="fecha">2023</text>
+<text x="60" y="303" font-size="13.2" textLength="190.1" lengthAdjust="spacingAndGlyphs" font-weight="600">Desarrollador Full Stack</text>
+<text x="60" y="320" font-size="12" textLength="79.2" lengthAdjust="spacingAndGlyphs" class="fecha">2022 – 2025</text>
+<text x="139.2" y="320" font-size="12" textLength="187.2" lengthAdjust="spacingAndGlyphs" class="gris"> · Sistemas y Computadores</text>
+<text x="60" y="351" font-size="13.2" textLength="198" lengthAdjust="spacingAndGlyphs" font-weight="600">Practicante Desarrollador</text>
+<text x="60" y="368" font-size="12" textLength="28.8" lengthAdjust="spacingAndGlyphs" class="fecha">2022</text>
+<text x="88.8" y="368" font-size="12" textLength="187.2" lengthAdjust="spacingAndGlyphs" class="gris"> · Sistemas y Computadores</text>
+<text x="60" y="399" font-size="13.2" textLength="118.8" lengthAdjust="spacingAndGlyphs" font-weight="600">Misión TIC 2022</text>
+<text x="60" y="416" font-size="12" textLength="28.8" lengthAdjust="spacingAndGlyphs" class="fecha">2022</text>
+<text x="88.8" y="416" font-size="12" textLength="43.2" lengthAdjust="spacingAndGlyphs" class="gris"> · UIS</text>
+<text x="60" y="447" font-size="13.2" textLength="285.1" lengthAdjust="spacingAndGlyphs" font-weight="600">Congreso Internacional de Ingeniería</text>
+<text x="60" y="464" font-size="12" textLength="28.8" lengthAdjust="spacingAndGlyphs" class="fecha">2021</text>
+<text x="88.8" y="464" font-size="12" textLength="43.2" lengthAdjust="spacingAndGlyphs" class="gris"> · UPB</text>
+</svg>

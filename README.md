@@ -1,116 +1,124 @@
-# 💻 Portafolio de Andrés Felipe Londoño Campos
+<p>
+<a href="https://apidriuc.github.io/Developer-Portfolio/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/readme/terminal-dark.svg">
+    <img width="100%" src="docs/readme/terminal-light.svg" alt="Una terminal ejecuta ./whoami --full y responde: Andrés Felipe Londoño Campos, desarrollador full stack en Bucaramanga, Colombia. Al lado está su retrato, hecho de puntos.">
+  </picture>
+</a>
+</p>
 
-**Ingeniero de Sistemas** · Desarrollador **Full Stack** (.NET, React, Node) · cursando **Especialización en Seguridad Informática**.
+Soy autodidacta y trabajo de extremo a extremo: interfaz, API, base de datos y despliegue. He hecho microservicios, integraciones con SQL Server y Oracle, y automatizaciones con IA y OCR. Ahora estudio seguridad informática para que lo que construyo sea seguro desde el diseño.
 
-Soy una persona autodidacta, enfocada en construir soluciones **escalables, seguras y de alto rendimiento**. Trabajo a diario con arquitecturas de microservicios, bases de datos, la nube e integraciones de IA. Este es mi portafolio personal: un espacio para mostrar mi experiencia, mis proyectos y la tecnología con la que trabajo.
+**[Entrar al portafolio →](https://apidriuc.github.io/Developer-Portfolio/)** · [LinkedIn](https://www.linkedin.com/in/andr%C3%A9s-felipe-londo%C3%B1o-campos-b03741222/) · [Correo](mailto:andresfloncam@gmail.com)
 
-🔗 **Sitio en vivo:** [apidriuc.github.io/Developer-Portfolio](https://apidriuc.github.io/Developer-Portfolio/)
-📧 **andresfloncam@gmail.com** · 🐙 [github.com/ApidriuC](https://github.com/ApidriuC)
+## // DevOS
 
-![Portafolio — modo oscuro](docs/preview-dark.png)
+Mi portafolio se ve como el escritorio de un desarrollador: cada sección es una ventana. Mi experiencia es un `git log`, los proyectos son repositorios, los servicios son funciones y el stack es un `stack.json`. Funciona en celular y en computador, en español e inglés, con tema claro y oscuro.
 
-<p align="center"><em>Tema «DevOS» — modo oscuro (arriba) y modo claro (abajo).</em></p>
+<p>
+<a href="https://apidriuc.github.io/Developer-Portfolio/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/readme/escritorio-dark.webp">
+    <img width="100%" src="docs/readme/escritorio-light.webp" alt="Ventanas del portafolio abiertas a la vez: servicios, foto de perfil, git log, proyectos, stack.json y npm run build.">
+  </picture>
+</a>
+</p>
 
-![Portafolio — modo claro](docs/preview-light.png)
+## // Proyectos
 
----
+<a href="https://github.com/ApidriuC/evaluacion-vulnerabilidades-agentes-llm">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/readme/llm-agent-lab-dark.webp">
+    <img align="left" width="340" src="docs/readme/llm-agent-lab-light.webp" alt="Tasa de ataques exitosos: 40,8 % sin defensas y 17,1 % con permisos mínimos y salida de datos limitada.">
+  </picture>
+</a>
 
-## 🪟 El concepto: «DevOS»
+### [LLM Agent Lab](https://github.com/ApidriuC/evaluacion-vulnerabilidades-agentes-llm)
 
-El portafolio está diseñado como un **editor de código / terminal**: cada sección es una "ventana" distinta, fiel a mi día a día como desarrollador.
+Laboratorio que mide qué tan vulnerable es un agente de IA. En 1.650 corridas, limitar sus permisos y su salida de datos bajó los ataques exitosos de 40,8 % a 17,1 %, sin perder utilidad.
 
-| Sección | Cómo se presenta |
-|---|---|
-| 🏠 Inicio | Una **terminal** con animación de escritura (`./whoami --full`) |
-| 📊 Métricas | Salida de `npm run build` con contadores |
-| 🌿 Trayectoria | Un **`git log`** con mi experiencia como commits |
-| 📁 Proyectos | Tarjetas tipo **repositorio de GitHub** |
-| 👤 Sobre mí | Un archivo **`README.md`** renderizado |
-| 🧠 Servicios | Tarjetas tipo **`function()`** |
-| 📦 Stack | Un **`stack.json`** con *syntax highlighting* |
-| 📬 Contacto | Una **terminal** con comandos |
+`Python` `OWASP LLM Top 10` `MITRE ATLAS` `Ollama`
 
-Además: **bilingüe Español/Inglés**, **modo claro y oscuro** (ambos persistentes) y diseño responsive.
+<br clear="left">
 
----
+<a href="https://github.com/ApidriuC/payment-checkout">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/readme/payment-checkout-dark.webp">
+    <img align="left" width="340" src="docs/readme/payment-checkout-light.webp" alt="Catálogo de la tienda, primer paso del pago con tarjeta.">
+  </picture>
+</a>
 
-## 👨‍💻 Sobre mí
+### [Payment Checkout](https://github.com/ApidriuC/payment-checkout)
 
-Graduado de **Ingeniería de Sistemas e Informática** (Universidad Pontificia Bolivariana, Bucaramanga – Colombia). Me especializo en desarrollo Full Stack con **.NET y React/TypeScript**, APIs y microservicios, gestión de bases de datos (**SQL Server, Oracle**) y despliegue en la nube (**AWS, Azure**). También tengo experiencia en integración de **IA, OCR y automatización**.
+Checkout de pago con tarjeta: SPA en React y API en NestJS con arquitectura hexagonal, reserva de stock y despliegue en AWS.
 
-Actualmente estoy fortaleciendo mi perfil hacia el **desarrollo seguro**, cursando una Especialización en Seguridad Informática y la certificación AWS Certified Cloud Practitioner.
+`TypeScript` `React` `NestJS` `PostgreSQL` `AWS` `Terraform`
 
----
+<br clear="left">
 
-## 🌿 Trayectoria
+<a href="https://github.com/ApidriuC/control-studio">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/readme/control-studio-dark.webp">
+    <img align="left" width="340" src="docs/readme/control-studio-light.webp" alt="Pantalla de Control Studio con el control DualSense y los ajustes de luz.">
+  </picture>
+</a>
 
-| Periodo | Rol | Empresa |
-|---|---|---|
-| **2025 – Actual** | Desarrollador de Software Full Stack | I.A.S Software |
-| **2022 – 2025** | Desarrollador de Software Full Stack | Sistemas y Computadores S.A. |
-| **2022** | Practicante Desarrollador de Software | Sistemas y Computadores S.A. |
+### [Control Studio](https://github.com/ApidriuC/control-studio)
 
----
+App de Windows para personalizar el control DualSense de PS5: luces, gatillos adaptativos, vibración y batería, sin Steam ni programas extra.
 
-## 🎓 Formación
+`JavaScript` `WebHID` `C#` `.NET Framework`
 
-- 🛡️ **Especialización en Seguridad Informática** — Universidad Pontificia Bolivariana · *en curso*
-- ☁️ **AWS Certified Cloud Practitioner** — Amazon Web Services · *en curso*
-- 🎓 **Ingeniero de Sistemas e Informática** — Universidad Pontificia Bolivariana · 2023
-- 🏅 **Certificación VERACODE** (seguridad de aplicaciones) · 2023
-- 🏅 **Certificación Misión TIC 2022** — Universidad Industrial de Santander · 2022
-- ✨ **1er Congreso Internacional de Ingeniería** — UPB · 2021
+<br clear="left">
 
----
+### Otros proyectos
 
-## 🧰 Stack
+- **[Stream For Labs](https://github.com/IngDeiver/streams-for-labs-web-client)**: administra, sincroniza y comparte archivos, fotos y video, con galería y streaming. Hecho en equipo.
+- **[SyCaptcha](https://github.com/ApidriuC/SyCaptcha.Client)**: captcha propio que detecta interacciones automatizadas o maliciosas.
+- **[MercAnalyzer](https://github.com/ApidriuC/MercAnalyzer.Client)**: web scraping para analizar y comparar precios del mercado.
+- **[Bingo](https://github.com/ApidriuC/Bingo_Alcaldia_Risaralda)**: algoritmo en Java que genera cartones de bingo.
+- **[EDESK Prisma](https://edeskprisma.syc.com.co/NoClient.html)**: servicio al cliente para contribuyentes en Colombia, con impuestos y trámites. Código privado.
+- **Dispensador – Casa Libro Total**: registro y dispensación de recursos. Código privado.
 
-- **Front-End:** React · Angular · Next.js · TypeScript · JavaScript · jQuery · HTML · CSS · Bootstrap · Tailwind
-- **Back-End:** Node.js · NestJS · .NET · C# · Java · Python · Docker
-- **Bases de datos:** SQL Server · Oracle · MySQL · PostgreSQL
-- **Cloud:** AWS · Azure · Terraform
-- **Herramientas:** Git · Visual Studio Code · Visual Studio 2022
+Buena parte de mi trabajo es de clientes o de la empresa y no puedo mostrarla aquí.
 
----
+## // Trayectoria
 
-## 📁 Proyectos destacados
+<p>
+<a href="https://apidriuc.github.io/Developer-Portfolio/#experience-me">
+  <picture>
+    <source media="(max-width: 767px)" srcset="docs/readme/trayectoria-movil.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/readme/trayectoria-dark.svg">
+    <img width="100%" src="docs/readme/trayectoria-light.svg" alt="Trayectoria como un git log con dos ramas. Trabajo: Desarrollador Full Stack en I.A.S Software, de 2025 a hoy; Desarrollador Full Stack en Sistemas y Computadores S.A., de 2022 a 2025; Practicante Desarrollador en Sistemas y Computadores S.A., 2022. Estudios: Especialización en Seguridad Informática, Universidad Pontificia Bolivariana, en curso; AWS Certified Cloud Practitioner, en curso; Ingeniero de Sistemas e Informática, Universidad Pontificia Bolivariana, 2023; Veracode, seguridad de aplicaciones, 2023; Misión TIC 2022, Universidad Industrial de Santander; 1er Congreso Internacional de Ingeniería, Universidad Pontificia Bolivariana, 2021.">
+  </picture>
+</a>
+</p>
 
-| Proyecto | Descripción | Enlace |
-|---|---|---|
-| **LLM Agent Lab** | Laboratorio que mide qué tan vulnerable es un agente de IA. En 1.650 corridas, limitar sus permisos y su salida de datos bajó los ataques exitosos de 40,8 % a 17,1 %, sin perder utilidad. | [Repo](https://github.com/ApidriuC/evaluacion-vulnerabilidades-agentes-llm) |
-| **Payment Checkout** | Checkout de pago con tarjeta: SPA en React y API en NestJS con arquitectura hexagonal, reserva de stock y despliegue en AWS. | [Repo](https://github.com/ApidriuC/payment-checkout) |
-| **Control Studio** | App de Windows para personalizar el control DualSense de PS5: luces, gatillos adaptativos, vibración y batería, sin Steam ni programas extra. | [Repo](https://github.com/ApidriuC/control-studio) |
-| **EDESK Prisma** | Plataforma de centralización del servicio al cliente para contribuyentes en Colombia: impuestos y trámites. | [Demo](https://edeskprisma.syc.com.co/NoClient.html) |
-| **Stream For Labs** | Proyecto en equipo: sistema distribuido para administrar, sincronizar y compartir archivos, fotos y video, con galería y streaming. | [Repo](https://github.com/IngDeiver/streams-for-labs-web-client) |
-| **SyCaptcha** | Captcha propio para detectar interacciones automatizadas o maliciosas. | [Repo](https://github.com/ApidriuC/SyCaptcha.Client) |
-| **MercAnalyzer** | Web scraping para análisis y comparación de precios del mercado. | [Repo](https://github.com/ApidriuC/MercAnalyzer.Client) |
-| **Dispensador – Casa Libro Total** | Módulo de registro y dispensación de recursos. | — |
-| **Bingo** | Algoritmo en Java para la generación de cartones de bingo. | [Repo](https://github.com/ApidriuC/Bingo_Alcaldia_Risaralda) |
+## // Stack
 
-> 🔒 Una parte importante de mi trabajo está en **proyectos privados o confidenciales** (de clientes y empresa) que no pueden exhibirse públicamente; en esos casos mi aporte queda reflejado como contribución a soluciones internas.
+**Front-end** `React` `Angular` `Next.js` `TypeScript` `JavaScript` `jQuery` `HTML` `CSS` `Bootstrap` `Tailwind`
 
----
+**Back-end** `.NET` `C#` `Node.js` `NestJS` `Java` `Python` `Docker`
 
-## 🛠️ Hecho con
+**Bases de datos** `SQL Server` `Oracle` `MySQL` `PostgreSQL`
 
-<div align="left">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" />
-  <img src="https://img.shields.io/badge/i18next-26A69A?style=for-the-badge&logo=i18next&logoColor=white" />
-</div>
+**Nube** `AWS` `Azure` `Terraform`
 
----
+**Herramientas** `Git` `Visual Studio Code` `Visual Studio 2022`
 
-## 📬 Contacto
+## // Cómo correrlo
 
-¿Tienes un proyecto, una oportunidad o simplemente quieres saludar?
+Está hecho con React, TypeScript, Vite, Tailwind CSS, Framer Motion e i18next. Necesitas Node 18.18 o superior.
 
-- 📧 **andresfloncam@gmail.com**
-- 🐙 [github.com/ApidriuC](https://github.com/ApidriuC)
-- 💼 [LinkedIn](https://www.linkedin.com/in/andr%C3%A9s-felipe-londo%C3%B1o-campos-b03741222/)
-- 🌐 [Sitio en vivo](https://apidriuc.github.io/Developer-Portfolio/)
+```bash
+npm install
+npm run dev
+```
 
-<p align="center"><sub>© Andrés Felipe Londoño Campos · Proyecto personal — textos, imágenes y datos son de mi autoría.</sub></p>
+Se abre en `http://localhost:5173/Developer-Portfolio/`.
+
+## // Contacto
+
+¿Tienes un proyecto, una oportunidad o simplemente quieres saludar? Escríbeme a [andresfloncam@gmail.com](mailto:andresfloncam@gmail.com) o por [LinkedIn](https://www.linkedin.com/in/andr%C3%A9s-felipe-londo%C3%B1o-campos-b03741222/).
+
+<sub>© Andrés Felipe Londoño Campos. Los textos, las imágenes y los datos son de mi autoría; el código está bajo licencia <a href="LICENSE">GPL-3.0</a>.</sub>
