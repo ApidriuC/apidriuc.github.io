@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "homepage": "https://ApidriuC.github.io/Developer-Portfolio",
+  "homepage": "https://apidriuc.github.io",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

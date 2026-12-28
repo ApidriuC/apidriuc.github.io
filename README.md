@@ -1,5 +1,5 @@
 <p>
-<a href="https://apidriuc.github.io/Developer-Portfolio/">
+<a href="https://apidriuc.github.io/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/readme/terminal-dark.svg">
     <img width="100%" src="docs/readme/terminal-light.svg" alt="Una terminal ejecuta ./whoami --full y responde: Andrés Felipe Londoño Campos, desarrollador full stack en Bucaramanga, Colombia. Al lado está su retrato, hecho de puntos.">
@@ -9,14 +9,14 @@
 
 Soy autodidacta y trabajo de extremo a extremo: interfaz, API, base de datos y despliegue. He hecho microservicios, integraciones con SQL Server y Oracle, y automatizaciones con IA y OCR. Ahora estudio seguridad informática para que lo que construyo sea seguro desde el diseño.
 
-**[Entrar al portafolio →](https://apidriuc.github.io/Developer-Portfolio/)** · [LinkedIn](https://www.linkedin.com/in/andr%C3%A9s-felipe-londo%C3%B1o-campos-b03741222/) · [Correo](mailto:andresfloncam@gmail.com)
+**[Entrar al portafolio →](https://apidriuc.github.io/)** · [LinkedIn](https://www.linkedin.com/in/andr%C3%A9s-felipe-londo%C3%B1o-campos-b03741222/) · [Correo](mailto:andresfloncam@gmail.com)
 
 ## // DevOS
 
 Mi portafolio se ve como el escritorio de un desarrollador: cada sección es una ventana. Mi experiencia es un `git log`, los proyectos son repositorios, los servicios son funciones y el stack es un `stack.json`. Funciona en celular y en computador, en español e inglés, con tema claro y oscuro.
 
 <p>
-<a href="https://apidriuc.github.io/Developer-Portfolio/">
+<a href="https://apidriuc.github.io/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/readme/escritorio-dark.webp">
     <img width="100%" src="docs/readme/escritorio-light.webp" alt="Ventanas del portafolio abiertas a la vez: servicios, foto de perfil, git log, proyectos, stack.json y npm run build.">
@@ -85,7 +85,7 @@ Buena parte de mi trabajo es de clientes o de la empresa y no puedo mostrarla aq
 ## // Trayectoria
 
 <p>
-<a href="https://apidriuc.github.io/Developer-Portfolio/#experience-me">
+<a href="https://apidriuc.github.io/#experience-me">
   <picture>
     <source media="(max-width: 767px)" srcset="docs/readme/trayectoria-movil.svg">
     <source media="(prefers-color-scheme: dark)" srcset="docs/readme/trayectoria-dark.svg">
@@ -115,7 +115,7 @@ npm install
 npm run dev
 ```
 
-Se abre en `http://localhost:5173/Developer-Portfolio/`.
+Se abre en `http://localhost:5173/`.
 
 ## // Contacto
 
