@@ -1,12 +1,13 @@
 import * as assets from '../assets';
 import { ContainerSkillProps } from 'types/props';
 
-/** Para añadir una tecnología: agrega un objeto al array `skills` de la categoría correspondiente. */
 export const containersSkills: ContainerSkillProps[] = [
     {
         label: 'Front-End',
         skills: [
             { label: 'React', sourceImage: assets.reactImage, sourceLink: 'https://es.react.dev' },
+            { label: 'React Native', sourceImage: assets.reactImage, sourceLink: 'https://reactnative.dev' },
+            { label: 'Expo', sourceImage: assets.expoImage, sourceLink: 'https://expo.dev' },
             { label: 'Angular', sourceImage: assets.angularImage, sourceLink: 'https://angular.dev' },
             { label: 'NextJS', sourceImage: assets.NextJs, sourceLink: 'https://nextjs.org' },
             { label: 'JavaScript', sourceImage: assets.javascriptImage, sourceLink: 'https://developer.mozilla.org/es/docs/Web/JavaScript' },
@@ -36,7 +37,8 @@ export const containersSkills: ContainerSkillProps[] = [
             { label: 'SQL Server', sourceImage: assets.sqlImage, sourceLink: 'https://www.microsoft.com/es-co/sql-server/sql-server-downloads' },
             { label: 'Oracle', sourceImage: assets.oracleImage, sourceLink: 'https://www.oracle.com/co' },
             { label: 'MySQL', sourceImage: assets.mySqlLogo, sourceLink: 'https://www.mysql.com' },
-            { label: 'PostgreSQL', sourceImage: assets.postgreSqlImage, sourceLink: 'https://www.postgresql.org' }
+            { label: 'PostgreSQL', sourceImage: assets.postgreSqlImage, sourceLink: 'https://www.postgresql.org' },
+            { label: 'Supabase', sourceImage: assets.supabaseImage, sourceLink: 'https://supabase.com' }
         ]
     },
     {

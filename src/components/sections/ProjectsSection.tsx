@@ -14,6 +14,9 @@ const langColor: Record<string, string> = {
     Bootstrap: '#7952b3',
     'Node.js': '#3c873a',
     React: '#61dafb',
+    'React Native': '#61dafb',
+    Expo: '#4630eb',
+    Supabase: '#3ecf8e',
     'Tailwind CSS': '#06b6d4',
     Python: '#3572A5',
     Java: '#b07219',
@@ -66,7 +69,7 @@ export const ProjectsSection = () => {
     );
 };
 
-const RepoCard = React.memo(({ title, titleKey, descKey, link, image, visibility, tags }: Project) => {
+const RepoCard = React.memo(({ title, titleKey, descKey, link, image, visibility, featured, tags }: Project) => {
     const { t } = useTranslation();
     const name = titleKey ? t(titleKey) : title;
     const isPublic = visibility === 'public';
@@ -78,7 +81,7 @@ const RepoCard = React.memo(({ title, titleKey, descKey, link, image, visibility
             : { label: t('project-confidential'), arrow: false };
 
     return (
-        <article className="repo-card">
+        <article className={`repo-card${featured ? ' is-featured' : ''}`}>
             <div className="flex items-start justify-between gap-2">
                 <span className="repo-name"><span className="ns">andres/</span>{slugify(name)}</span>
                 <span className={`badge-visibility ${isPublic ? 'is-public' : 'is-private'}`}>
@@ -88,7 +91,7 @@ const RepoCard = React.memo(({ title, titleKey, descKey, link, image, visibility
             </div>
 
             {descKey && (
-                <p className="text-muted text-left mt-1" style={{ fontSize: '0.8rem', lineHeight: 1.5 }}>{t(descKey)}</p>
+                <p className="repo-desc">{t(descKey)}</p>
             )}
 
             <div className="repo-thumb">

@@ -1,20 +1,13 @@
-/* ============================================================
-   Portafolio — «DevOS» : el sitio como un editor de código / IDE
-   Tema editor (claro / oscuro) + chrome de ventanas + syntax colors
-   ============================================================ */
-
 :root {
     font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
     --font-mono: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
 
-    /* Tipografía fluida */
     --size-text-big: clamp(2.2rem, 6vw, 4.2rem);
     --size-text-default: clamp(1.05rem, 2.2vw, 1.4rem);
     --size-text-small: clamp(0.85rem, 1.6vw, 1rem);
 
     --animate-duration: 0.5s;
 
-    /* ---------- Tema CLARO (editor light) ---------- */
     --bg: #eef1f5;
     --bg-2: #f6f8fa;
     --bg-3: #ffffff;
@@ -43,7 +36,6 @@
 }
 
 :root[data-theme='dark'] {
-    /* ---------- Tema OSCURO (editor dark) ---------- */
     --bg: #090b10;
     --bg-2: #0d1117;
     --bg-3: #11151c;
@@ -70,10 +62,6 @@
     --bar-bg: rgba(22, 27, 34, 0.80);
     --bar-shadow: 0 8px 24px -6px rgba(0, 0, 0, 0.65);
 }
-
-/* ============================================================
-   Base
-   ============================================================ */
 
 html {
     height: 100%;
@@ -110,7 +98,6 @@ body code {
     color: var(--text);
 }
 
-/* Scrollbar tipo editor */
 body *::-webkit-scrollbar {
     width: 10px;
     height: 10px;
@@ -127,10 +114,6 @@ body *::-webkit-scrollbar-thumb:hover {
     background-color: var(--text-muted);
     background-clip: padding-box;
 }
-
-/* ============================================================
-   Utilidades
-   ============================================================ */
 
 .mono {
     font-family: var(--font-mono);
@@ -181,7 +164,6 @@ body *::-webkit-scrollbar-thumb:hover {
     will-change: opacity, transform;
 }
 
-/* Etiqueta "dev" tipo comentario o ruta */
 .dev-tag {
     font-family: var(--font-mono);
     color: var(--accent);
@@ -212,7 +194,6 @@ body *::-webkit-scrollbar-thumb:hover {
     max-width: 60ch;
 }
 
-/* Cursor parpadeante */
 .caret {
     display: inline-block;
     width: 0.6ch;
@@ -228,10 +209,6 @@ body *::-webkit-scrollbar-thumb:hover {
         opacity: 0;
     }
 }
-
-/* ============================================================
-   Window chrome (reutilizable)
-   ============================================================ */
 
 .window {
     background: var(--bg-3);
@@ -320,10 +297,6 @@ body *::-webkit-scrollbar-thumb:hover {
         linear-gradient(var(--bg-3), var(--bg-3)) padding-box;
 }
 
-/* ============================================================
-   Terminal (Hero / Contacto)
-   ============================================================ */
-
 .term-line {
     font-family: var(--font-mono);
     font-size: clamp(0.85rem, 1.7vw, 1.05rem);
@@ -371,7 +344,6 @@ body *::-webkit-scrollbar-thumb:hover {
     color: var(--accent) !important;
 }
 
-/* Chips de rol */
 .role-chip {
     display: inline-flex;
     align-items: center;
@@ -385,7 +357,6 @@ body *::-webkit-scrollbar-thumb:hover {
     color: var(--text);
 }
 
-/* Indicador de scroll del hero (solo md+) */
 .scroll-hint {
     position: absolute;
     bottom: 1.5rem;
@@ -427,10 +398,6 @@ body *::-webkit-scrollbar-thumb:hover {
         animation: none;
     }
 }
-
-/* ============================================================
-   Botones
-   ============================================================ */
 
 .btn-primary {
     display: inline-flex;
@@ -474,10 +441,6 @@ body *::-webkit-scrollbar-thumb:hover {
     color: var(--accent) !important;
 }
 
-/* ============================================================
-   STATS — salida de compilación
-   ============================================================ */
-
 .build-ok {
     font-family: var(--font-mono);
     font-size: var(--size-text-small);
@@ -504,10 +467,6 @@ body *::-webkit-scrollbar-thumb:hover {
     font-size: var(--size-text-small);
     margin-top: 0.3rem;
 }
-
-/* ============================================================
-   ABOUT — README.md renderizado
-   ============================================================ */
 
 .md h3 {
     font-size: clamp(1.5rem, 4vw, 2.2rem);
@@ -569,10 +528,6 @@ body *::-webkit-scrollbar-thumb:hover {
     color: var(--text);
 }
 
-/* ============================================================
-   EXPERIENCE — git log
-   ============================================================ */
-
 .gitlog {
     font-family: var(--font-mono);
 }
@@ -610,7 +565,6 @@ body *::-webkit-scrollbar-thumb:hover {
 }
 
 @keyframes pulse-node {
-
     0%,
     100% {
         box-shadow: 0 0 0 3px var(--bg-3), 0 0 0 5px var(--accent);
@@ -655,10 +609,6 @@ body *::-webkit-scrollbar-thumb:hover {
     margin-top: 0.4rem;
     line-height: 1.6;
 }
-
-/* ============================================================
-   SERVICES — tarjetas function()
-   ============================================================ */
 
 .fn-card {
     padding: 1.4rem;
@@ -712,10 +662,6 @@ body *::-webkit-scrollbar-thumb:hover {
     font-size: 0.8rem;
     margin-top: 0.8rem;
 }
-
-/* ============================================================
-   SKILLS — stack.json  +  EDUCATION — explorer
-   ============================================================ */
 
 .code-view {
     font-family: var(--font-mono);
@@ -785,7 +731,6 @@ body *::-webkit-scrollbar-thumb:hover {
     color: var(--green);
 }
 
-/* Explorer (educación) */
 .explorer-item {
     display: flex;
     align-items: center;
@@ -828,7 +773,6 @@ body *::-webkit-scrollbar-thumb:hover {
     }
 }
 
-/* Education cards (más presencia) */
 .edu-card {
     display: flex;
     gap: 0.9rem;
@@ -906,10 +850,6 @@ body *::-webkit-scrollbar-thumb:hover {
     padding: 0.1rem 0.6rem;
 }
 
-/* ============================================================
-   PROJECTS — repo cards
-   ============================================================ */
-
 .repo-card {
     display: flex;
     flex-direction: column;
@@ -975,6 +915,44 @@ body *::-webkit-scrollbar-thumb:hover {
     padding: 6%;
 }
 
+.repo-desc {
+    margin-top: 0.25rem;
+    font-size: 0.8rem;
+    line-height: 1.5;
+    text-align: left;
+    color: var(--text-muted);
+}
+
+.repo-card.is-featured .repo-thumb img {
+    object-fit: cover;
+    padding: 0;
+}
+
+@media (min-width: 1024px) {
+    .repo-card.is-featured {
+        display: grid;
+        grid-column: 1 / -1;
+        grid-template: auto auto auto 1fr / 5fr 7fr;
+        column-gap: 2rem;
+        padding: 1.6rem;
+    }
+
+    .repo-card.is-featured .repo-thumb {
+        grid-area: 1 / 2 / -1 / 3;
+        margin: 0;
+    }
+
+    .repo-card.is-featured .repo-name {
+        font-size: 1.35rem;
+    }
+
+    .repo-card.is-featured .repo-desc {
+        margin: 0.75rem 0 1.25rem;
+        font-size: 1rem;
+        line-height: 1.65;
+    }
+}
+
 .repo-lang {
     display: inline-flex;
     align-items: center;
@@ -1001,10 +979,6 @@ body *::-webkit-scrollbar-thumb:hover {
     padding-top: 0.8rem;
 }
 
-/* ============================================================
-   Social (Contacto)
-   ============================================================ */
-
 .social-link {
     display: inline-flex;
     align-items: center;
@@ -1024,10 +998,6 @@ body *::-webkit-scrollbar-thumb:hover {
     border-color: var(--accent);
     color: var(--accent);
 }
-
-/* ============================================================
-   FORM modal (certificados)
-   ============================================================ */
 
 .back_form {
     background: rgba(1, 4, 9, 0.72);
@@ -1068,10 +1038,6 @@ body *::-webkit-scrollbar-thumb:hover {
     filter: brightness(1.05);
 }
 
-/* ============================================================
-   Animaciones legacy (modal fade)
-   ============================================================ */
-
 @keyframes fadeIn {
     from {
         opacity: 0;
@@ -1104,10 +1070,6 @@ body *::-webkit-scrollbar-thumb:hover {
 .animate__fadeOut {
     animation-name: fadeOut;
 }
-
-/* ============================================================
-   Media queries
-   ============================================================ */
 
 @media (max-width: 768px) {
     .window-body {

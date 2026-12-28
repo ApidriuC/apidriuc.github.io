@@ -45,6 +45,7 @@ export interface Project {
     link?: string,
     image: string,
     visibility: ProjectVisibility,
+    featured?: boolean,
     gradient?: string,
     tags: TagProps[]
 }

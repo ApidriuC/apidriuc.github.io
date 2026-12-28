@@ -3,6 +3,21 @@ import * as assets from '../assets';
 
 export const projects: Project[] = [
     {
+        title: 'Quenido',
+        descKey: 'project-quenido-desc',
+        link: 'https://github.com/ApidriuC/quenido',
+        image: assets.quenidoImage,
+        visibility: 'public',
+        featured: true,
+        tags: [
+            { alt: 'React Native' },
+            { alt: 'Expo' },
+            { image: assets.typeScriptImage, alt: 'TypeScript' },
+            { alt: 'Supabase' },
+            { image: assets.postgreSqlImage, alt: 'PostgreSQL' }
+        ]
+    },
+    {
         title: 'LLM Agent Lab',
         descKey: 'project-llm-lab-desc',
         link: 'https://github.com/ApidriuC/evaluacion-vulnerabilidades-agentes-llm',

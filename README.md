@@ -26,6 +26,21 @@ Mi portafolio se ve como el escritorio de un desarrollador: cada sección es una
 
 ## // Proyectos
 
+<a href="https://github.com/ApidriuC/quenido">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/readme/quenido-dark.webp">
+    <img align="left" width="340" src="docs/readme/quenido-light.webp" alt="Tres pantallas de Quenido: el dinero de los dos, el inicio con dos pajaritos en su nido y las metas de ahorro.">
+  </picture>
+</a>
+
+### [Quenido](https://github.com/ApidriuC/quenido)
+
+App para parejas: la plata, las fechas y los planes de los dos, en un solo nido. Cada nido es privado: la base de datos revisa los permisos fila por fila, y las pruebas intentan colarse en nidos ajenos.
+
+`React Native` `Expo` `TypeScript` `Supabase` `PostgreSQL`
+
+<br clear="left">
+
 <a href="https://github.com/ApidriuC/evaluacion-vulnerabilidades-agentes-llm">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/readme/llm-agent-lab-dark.webp">
@@ -96,11 +111,11 @@ Buena parte de mi trabajo es de clientes o de la empresa y no puedo mostrarla aq
 
 ## // Stack
 
-**Front-end** `React` `Angular` `Next.js` `TypeScript` `JavaScript` `jQuery` `HTML` `CSS` `Bootstrap` `Tailwind`
+**Front-end** `React` `React Native` `Expo` `Angular` `Next.js` `TypeScript` `JavaScript` `jQuery` `HTML` `CSS` `Bootstrap` `Tailwind`
 
 **Back-end** `.NET` `C#` `Node.js` `NestJS` `Java` `Python` `Docker`
 
-**Bases de datos** `SQL Server` `Oracle` `MySQL` `PostgreSQL`
+**Bases de datos** `SQL Server` `Oracle` `MySQL` `PostgreSQL` `Supabase`
 
 **Nube** `AWS` `Azure` `Terraform`
 

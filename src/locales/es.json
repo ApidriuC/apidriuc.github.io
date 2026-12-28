@@ -102,6 +102,7 @@
     "project-confidential": "Proyecto confidencial",
     "projects-view-more": "Ver más en GitHub",
     "bingo-project-label": "Algoritmo de generación de Bingos",
+    "project-quenido-desc": "App para parejas: la plata, las fechas y los planes de los dos, en un solo nido. Cada nido es privado: la base de datos revisa los permisos fila por fila, y las pruebas intentan colarse en nidos ajenos.",
     "project-llm-lab-desc": "Laboratorio que mide qué tan vulnerable es un agente de IA. En 1.650 corridas, limitar sus permisos y su salida de datos bajó los ataques exitosos de 40,8 % a 17,1 %, sin perder utilidad.",
     "project-control-studio-desc": "App de Windows para personalizar el control DualSense de PS5: luces, gatillos adaptativos, vibración y batería, sin Steam ni programas extra.",
     "project-payment-checkout-desc": "Checkout de pago con tarjeta: SPA en React y API en NestJS con arquitectura hexagonal, reserva de stock y despliegue en AWS.",
