@@ -6,7 +6,9 @@ export const projects: Project[] = [
         title: 'Quenido',
         descKey: 'project-quenido-desc',
         link: 'https://github.com/ApidriuC/quenido',
+        appLink: 'https://quenido.pages.dev',
         image: assets.quenidoImage,
+        desktopImage: assets.quenidoDesktopImage,
         visibility: 'public',
         featured: true,
         tags: [

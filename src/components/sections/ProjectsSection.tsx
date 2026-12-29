@@ -69,7 +69,7 @@ export const ProjectsSection = () => {
     );
 };
 
-const RepoCard = React.memo(({ title, titleKey, descKey, link, image, visibility, featured, tags }: Project) => {
+const RepoCard = React.memo(({ title, titleKey, descKey, link, appLink, image, desktopImage, visibility, featured, tags }: Project) => {
     const { t } = useTranslation();
     const name = titleKey ? t(titleKey) : title;
     const isPublic = visibility === 'public';
@@ -79,6 +79,16 @@ const RepoCard = React.memo(({ title, titleKey, descKey, link, image, visibility
         : link
             ? { label: t('project-view-site'), arrow: true }
             : { label: t('project-confidential'), arrow: false };
+
+    const mainAction = link ? (
+        <a className="repo-link" href={link} target="_blank" rel="noreferrer">
+            {cta.arrow && <Icon name="arrow-up-right" size={14} />}{cta.label}
+        </a>
+    ) : (
+        <span className="repo-link text-muted" style={{ color: 'var(--text-muted)' }}>
+            <Icon name="lock" size={13} />{cta.label}
+        </span>
+    );
 
     return (
         <article className={`repo-card${featured ? ' is-featured' : ''}`}>
@@ -95,7 +105,10 @@ const RepoCard = React.memo(({ title, titleKey, descKey, link, image, visibility
             )}
 
             <div className="repo-thumb">
-                <img src={image} alt={name} loading="lazy" decoding="async" />
+                <picture className="contents">
+                    {desktopImage && <source media="(min-width: 1024px)" srcSet={desktopImage} />}
+                    <img src={image} alt={name} loading="lazy" decoding="async" />
+                </picture>
             </div>
 
             <div className="flex flex-wrap gap-3 items-center">
@@ -107,15 +120,14 @@ const RepoCard = React.memo(({ title, titleKey, descKey, link, image, visibility
                 ))}
             </div>
 
-            {link ? (
-                <a className="repo-link" href={link} target="_blank" rel="noreferrer">
-                    {cta.arrow && <Icon name="arrow-up-right" size={14} />}{cta.label}
-                </a>
-            ) : (
-                <span className="repo-link text-muted" style={{ color: 'var(--text-muted)' }}>
-                    <Icon name="lock" size={13} />{cta.label}
-                </span>
-            )}
+            {appLink ? (
+                <div className="repo-actions">
+                    <a className="btn-primary" href={appLink} target="_blank" rel="noreferrer">
+                        {t('project-open-app')}<Icon name="arrow-up-right" size={15} />
+                    </a>
+                    {mainAction}
+                </div>
+            ) : mainAction}
         </article>
     );
 });

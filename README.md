@@ -29,7 +29,7 @@ Mi portafolio se ve como el escritorio de un desarrollador: cada sección es una
 <a href="https://github.com/ApidriuC/quenido">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/readme/quenido-dark.webp">
-    <img align="left" width="340" src="docs/readme/quenido-light.webp" alt="Tres pantallas de Quenido: el dinero de los dos, el inicio con dos pajaritos en su nido y las metas de ahorro.">
+    <img align="left" width="340" src="docs/readme/quenido-light.webp" alt="Tres pantallas de Quenido: la lista de mercado, el inicio con dos pajaritos en su nido y los oficios de la casa.">
   </picture>
 </a>
 
