@@ -32,7 +32,7 @@ export const projects: Project[] = [
             { alt: 'Three.js' },
             { image: assets.typeScriptImage, alt: 'TypeScript' },
             { alt: 'Web Audio' },
-            { alt: 'Vite' }
+            { alt: 'Cloudflare' }
         ]
     },
     {

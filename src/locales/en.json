@@ -105,7 +105,7 @@
     "projects-view-more": "View more on GitHub",
     "bingo-project-label": "Bingo Generation Algorithm",
     "project-quenido-desc": "App for couples: shared money, dates and plans in a single nest. Every nest is private: the database checks permissions row by row, and the tests try to break into other couples' nests.",
-    "project-jaque-desc": "3D chess: every checkmate takes you up a stretch of the mountain and every mistake breaks the rock you stand on. The mountain, the pieces and the sound are generated in code, with no models or images, and a custom solver verifies all 32 puzzles.",
+    "project-jaque-desc": "3D chess: every checkmate takes you up a stretch of the mountain and every mistake breaks the rock you stand on. You can also challenge someone online: send them a link and a server checks every move. The mountain, the pieces and the sound are generated in code, and a custom solver verifies all 32 puzzles.",
     "project-llm-lab-desc": "Lab that measures how vulnerable an AI agent is. Across 1,650 runs, restricting its permissions and data egress cut successful attacks from 40.8% to 17.1%, with no loss of usefulness.",
     "project-control-studio-desc": "Windows app to customize the PS5 DualSense controller: lighting, adaptive triggers, vibration and battery, with no Steam or extra software.",
     "project-payment-checkout-desc": "Credit-card checkout: React SPA and NestJS API with hexagonal architecture, stock reservation and AWS deployment.",

@@ -50,9 +50,9 @@ App para parejas: la plata, las fechas y los planes de los dos, en un solo nido.
 
 ### [Jaque al Vacío](https://github.com/ApidriuC/jaque-al-vacio)
 
-Ajedrez en 3D: cada mate te sube un tramo de la montaña y cada error rompe la roca que pisas. La montaña, las piezas y el sonido se generan con código, sin modelos ni imágenes, y un solucionador propio verifica los 32 acertijos.
+Ajedrez en 3D: cada mate te sube un tramo de la montaña y cada error rompe la roca que pisas. También puedes retar a otra persona en línea: le mandas un enlace y un servidor revisa cada jugada. La montaña, las piezas y el sonido nacen del código, y un solucionador propio verifica los 32 acertijos.
 
-`Three.js` `TypeScript` `Web Audio` `Vite`
+`Three.js` `TypeScript` `Web Audio` `Cloudflare`
 
 <br clear="left">
 

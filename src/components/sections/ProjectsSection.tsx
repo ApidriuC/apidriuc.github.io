@@ -19,7 +19,7 @@ const langColor: Record<string, string> = {
     Supabase: '#3ecf8e',
     'Three.js': '#049ef4',
     'Web Audio': '#ffbf69',
-    Vite: '#646cff',
+    Cloudflare: '#f6821f',
     'Tailwind CSS': '#06b6d4',
     Python: '#3572A5',
     Java: '#b07219',
