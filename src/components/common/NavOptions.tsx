@@ -18,8 +18,8 @@ interface NavLink {
 const navLinks: NavLink[] = [
     { icon: 'home', labelKey: 'option-home-label', target: 'intro' },
     { icon: 'git-branch', labelKey: 'option-experience-label', target: 'experience-me' },
-    { icon: 'folder', labelKey: 'option-projects-label', target: 'projects-me' },
     { icon: 'user', labelKey: 'option-about-me-label', target: 'about-me' },
+    { icon: 'folder', labelKey: 'option-projects-label', target: 'projects-me' },
     { icon: 'rocket', labelKey: 'option-services-label', target: 'services-me' },
     { icon: 'code', labelKey: 'option-skills-label', target: 'skills-me' },
     { icon: 'mail', labelKey: 'option-contact-label', target: 'contact-me' }

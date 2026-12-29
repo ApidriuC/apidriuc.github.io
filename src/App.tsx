@@ -35,8 +35,8 @@ export const App = () => {
                     <HelloSection />
                     <StatsSection />
                     <ExperienceSection />
-                    <ProjectsSection />
                     <AboutMeSection />
+                    <ProjectsSection />
                     <ServicesSection />
                     <SkillsSection />
                     <ConnectMeSection />
