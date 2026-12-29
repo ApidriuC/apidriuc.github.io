@@ -44,6 +44,7 @@ export interface Project {
     descKey?: string,
     link?: string,
     appLink?: string,
+    appLabelKey?: string,
     image: string,
     desktopImage?: string,
     visibility: ProjectVisibility,

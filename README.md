@@ -41,6 +41,21 @@ App para parejas: la plata, las fechas y los planes de los dos, en un solo nido.
 
 <br clear="left">
 
+<a href="https://github.com/ApidriuC/jaque-al-vacio">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/readme/jaque-al-vacio-dark.webp">
+    <img align="left" width="340" src="docs/readme/jaque-al-vacio-light.webp" alt="Un escalador de casco amarillo, parado en una roca agrietada, enfrenta a un ente con corona al otro lado de un tablero de ajedrez, entre montañas nevadas.">
+  </picture>
+</a>
+
+### [Jaque al Vacío](https://github.com/ApidriuC/jaque-al-vacio)
+
+Ajedrez en 3D: cada mate te sube un tramo de la montaña y cada error rompe la roca que pisas. La montaña, las piezas y el sonido se generan con código, sin modelos ni imágenes, y un solucionador propio verifica los 32 acertijos.
+
+`Three.js` `TypeScript` `Web Audio` `Vite`
+
+<br clear="left">
+
 <a href="https://github.com/ApidriuC/evaluacion-vulnerabilidades-agentes-llm">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/readme/llm-agent-lab-dark.webp">

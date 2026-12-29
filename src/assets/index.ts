@@ -33,6 +33,7 @@ export { default as paymentCheckoutImage } from '../assets/payment-checkout.webp
 export { default as pythonImage } from '../assets/python-logo.webp';
 export { default as quenidoImage } from '../assets/quenido.webp';
 export { default as quenidoDesktopImage } from '../assets/quenido-desktop.webp';
+export { default as jaqueAlVacioImage } from '../assets/jaque-al-vacio.webp';
 export { default as reactImage } from '../assets/react-logo.webp';
 export { default as sqlImage } from '../assets/sql-logo.webp';
 export { default as streamLabsImage } from '../assets/stream-labs.webp';

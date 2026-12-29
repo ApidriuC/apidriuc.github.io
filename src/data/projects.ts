@@ -20,6 +20,22 @@ export const projects: Project[] = [
         ]
     },
     {
+        title: 'Jaque al Vacío',
+        descKey: 'project-jaque-desc',
+        link: 'https://github.com/ApidriuC/jaque-al-vacio',
+        appLink: 'https://apidriuc.github.io/jaque-al-vacio/',
+        appLabelKey: 'project-play',
+        image: assets.jaqueAlVacioImage,
+        visibility: 'public',
+        featured: true,
+        tags: [
+            { alt: 'Three.js' },
+            { image: assets.typeScriptImage, alt: 'TypeScript' },
+            { alt: 'Web Audio' },
+            { alt: 'Vite' }
+        ]
+    },
+    {
         title: 'LLM Agent Lab',
         descKey: 'project-llm-lab-desc',
         link: 'https://github.com/ApidriuC/evaluacion-vulnerabilidades-agentes-llm',

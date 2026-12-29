@@ -17,6 +17,9 @@ const langColor: Record<string, string> = {
     'React Native': '#61dafb',
     Expo: '#4630eb',
     Supabase: '#3ecf8e',
+    'Three.js': '#049ef4',
+    'Web Audio': '#ffbf69',
+    Vite: '#646cff',
     'Tailwind CSS': '#06b6d4',
     Python: '#3572A5',
     Java: '#b07219',
@@ -69,7 +72,7 @@ export const ProjectsSection = () => {
     );
 };
 
-const RepoCard = React.memo(({ title, titleKey, descKey, link, appLink, image, desktopImage, visibility, featured, tags }: Project) => {
+const RepoCard = React.memo(({ title, titleKey, descKey, link, appLink, appLabelKey, image, desktopImage, visibility, featured, tags }: Project) => {
     const { t } = useTranslation();
     const name = titleKey ? t(titleKey) : title;
     const isPublic = visibility === 'public';
@@ -123,7 +126,7 @@ const RepoCard = React.memo(({ title, titleKey, descKey, link, appLink, image, d
             {appLink ? (
                 <div className="repo-actions">
                     <a className="btn-primary" href={appLink} target="_blank" rel="noreferrer">
-                        {t('project-open-app')}<Icon name="arrow-up-right" size={15} />
+                        {t(appLabelKey ?? 'project-open-app')}<Icon name="arrow-up-right" size={15} />
                     </a>
                     {mainAction}
                 </div>
