@@ -36,6 +36,22 @@ export const projects: Project[] = [
         ]
     },
     {
+        title: 'EscApp',
+        descKey: 'project-escapp-desc',
+        link: 'https://github.com/ApidriuC/escapp',
+        appLink: 'https://apidriuc.github.io/escapp/',
+        appLabelKey: 'project-play',
+        image: assets.escappImage,
+        visibility: 'public',
+        featured: true,
+        tags: [
+            { alt: 'Three.js' },
+            { image: assets.typeScriptImage, alt: 'TypeScript' },
+            { alt: 'Web Audio' },
+            { alt: 'Vite' }
+        ]
+    },
+    {
         title: 'LLM Agent Lab',
         descKey: 'project-llm-lab-desc',
         link: 'https://github.com/ApidriuC/evaluacion-vulnerabilidades-agentes-llm',

@@ -20,6 +20,7 @@ const langColor: Record<string, string> = {
     'Three.js': '#049ef4',
     'Web Audio': '#ffbf69',
     Cloudflare: '#f6821f',
+    Vite: '#646cff',
     'Tailwind CSS': '#06b6d4',
     Python: '#3572A5',
     Java: '#b07219',
@@ -55,7 +56,7 @@ export const ProjectsSection = () => {
                         </p>
                     </div>
 
-                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                    <div className="repo-grid">
                         {projects.map((project, index) => <RepoCard key={index} {...project} />)}
                     </div>
 
@@ -93,8 +94,10 @@ const RepoCard = React.memo(({ title, titleKey, descKey, link, appLink, appLabel
         </span>
     );
 
+    const layout = !featured ? 'is-compact' : desktopImage ? 'is-featured is-wide' : 'is-featured';
+
     return (
-        <article className={`repo-card${featured ? ' is-featured' : ''}`}>
+        <article className={`repo-card ${layout}`}>
             <div className="flex items-start justify-between gap-2">
                 <span className="repo-name"><span className="ns">andres/</span>{slugify(name)}</span>
                 <span className={`badge-visibility ${isPublic ? 'is-public' : 'is-private'}`}>
@@ -114,7 +117,7 @@ const RepoCard = React.memo(({ title, titleKey, descKey, link, appLink, appLabel
                 </picture>
             </div>
 
-            <div className="flex flex-wrap gap-3 items-center">
+            <div className="repo-tags">
                 {tags.slice(0, 6).map((tag, index) => (
                     <span key={index} className="repo-lang">
                         <span className="lang-dot" style={{ background: langColor[tag.alt] ?? 'var(--text-muted)' }} />

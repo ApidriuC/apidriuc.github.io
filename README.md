@@ -56,6 +56,21 @@ Ajedrez en 3D: cada mate te sube un tramo de la montaña y cada error rompe la r
 
 <br clear="left">
 
+<a href="https://github.com/ApidriuC/escapp">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/readme/escapp-dark.webp">
+    <img align="left" width="340" src="docs/readme/escapp-light.webp" alt="Un programador de buzo amarillo salta por una ventana rota hacia las azoteas mientras dos personas de Talento Humano corren detrás.">
+  </picture>
+</a>
+
+### [EscApp](https://github.com/ApidriuC/escapp)
+
+Juego de parkour en 3D: son las cinco y un programador huye por las azoteas mientras media oficina lo persigue para una última reunión. La ciudad, los personajes y la música nacen del código, y un piloto automático termina los tres niveles antes de cada publicación.
+
+`Three.js` `TypeScript` `Web Audio` `Vite`
+
+<br clear="left">
+
 <a href="https://github.com/ApidriuC/evaluacion-vulnerabilidades-agentes-llm">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/readme/llm-agent-lab-dark.webp">
