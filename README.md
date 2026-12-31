@@ -71,6 +71,21 @@ Juego de parkour en 3D: son las cinco y un programador huye por las azoteas mien
 
 <br clear="left">
 
+<a href="https://github.com/ApidriuC/enrabichados">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/readme/enrabichados-dark.webp">
+    <img align="left" width="340" src="docs/readme/enrabichados-light.webp" alt="Seis animales furiosos con motosierra, abejas, láser y una piraña bazuca, frente a la explosión de un hipopótamo atómico.">
+  </picture>
+</a>
+
+### [Enrabichados](https://github.com/ApidriuC/enrabichados)
+
+Peleas por turnos entre animales diminutos y furiosos, hasta seis en línea: motosierra, lluvia de vacas y un hipopótamo atómico que se lleva medio mapa. Los dibujos y el sonido nacen del código, y un servidor calcula la partida 60 veces por segundo para que nadie haga trampa.
+
+`JavaScript` `Canvas 2D` `WebSocket` `Cloudflare`
+
+<br clear="left">
+
 <a href="https://github.com/ApidriuC/evaluacion-vulnerabilidades-agentes-llm">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/readme/llm-agent-lab-dark.webp">

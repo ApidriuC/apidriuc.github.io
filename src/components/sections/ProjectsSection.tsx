@@ -20,6 +20,8 @@ const langColor: Record<string, string> = {
     'Three.js': '#049ef4',
     'Web Audio': '#ffbf69',
     Cloudflare: '#f6821f',
+    'Canvas 2D': '#e8452c',
+    WebSocket: '#3aa6a0',
     Vite: '#646cff',
     'Tailwind CSS': '#06b6d4',
     Python: '#3572A5',

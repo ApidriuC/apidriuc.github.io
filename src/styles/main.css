@@ -1022,8 +1022,13 @@ body *::-webkit-scrollbar-thumb:hover {
 }
 
 @media (min-width: 1024px) {
+    .repo-card.is-featured:not(.is-wide),
     .repo-card.is-compact {
         grid-column: span 2;
+    }
+
+    .repo-card.is-featured:not(.is-wide) .repo-name {
+        font-size: 0.95rem;
     }
 
     .repo-card.is-featured .repo-name {

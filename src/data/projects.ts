@@ -23,7 +23,7 @@ export const projects: Project[] = [
         title: 'Jaque al Vacío',
         descKey: 'project-jaque-desc',
         link: 'https://github.com/ApidriuC/jaque-al-vacio',
-        appLink: 'https://apidriuc.github.io/jaque-al-vacio/',
+        appLink: 'https://jaque-al-vacio.pages.dev',
         appLabelKey: 'project-play',
         image: assets.jaqueAlVacioImage,
         visibility: 'public',
@@ -49,6 +49,22 @@ export const projects: Project[] = [
             { image: assets.typeScriptImage, alt: 'TypeScript' },
             { alt: 'Web Audio' },
             { alt: 'Vite' }
+        ]
+    },
+    {
+        title: 'Enrabichados',
+        descKey: 'project-enrabichados-desc',
+        link: 'https://github.com/ApidriuC/enrabichados',
+        appLink: 'https://enrabichados.pages.dev',
+        appLabelKey: 'project-play',
+        image: assets.enrabichadosImage,
+        visibility: 'public',
+        featured: true,
+        tags: [
+            { image: assets.javascriptImage, alt: 'JavaScript' },
+            { alt: 'Canvas 2D' },
+            { alt: 'WebSocket' },
+            { alt: 'Cloudflare' }
         ]
     },
     {

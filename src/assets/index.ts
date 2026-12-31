@@ -11,6 +11,7 @@ export { default as controlStudioImage } from '../assets/control-studio.webp';
 export { default as dispensadorImage } from '../assets/dispensador-registro.webp';
 export { default as dockerImage } from '../assets/docker.webp';
 export { default as edeskPrismaImage } from '../assets/edesk-prisma.webp';
+export { default as enrabichadosImage } from '../assets/enrabichados.webp';
 export { default as escappImage } from '../assets/escapp.webp';
 export { default as expoImage } from '../assets/expo-logo.svg';
 export { default as htmlImage } from '../assets/icon-html.webp';
